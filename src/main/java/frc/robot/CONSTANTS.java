@@ -60,6 +60,9 @@ import edu.wpi.first.wpilibj.RobotBase;
 
 public class CONSTANTS {
 
+    // MARK: My Cool Robot
+    public static final String ROBOT_NAME = "2026BlowerBot";
+    
     //RobotContainer
     public static final int CONTROLLER_PORT = 0;
 

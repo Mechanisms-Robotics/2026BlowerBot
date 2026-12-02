@@ -141,7 +141,7 @@ public class RobotContainer {
             .square().onTrue(blowers.commandBlowerOn(2))
             .onFalse(blowers.commandBlowerOff(2));
         this.controller
-            .R2().onTrue(blowers.commandBlowerOn(3))
+            .R2().onTrue(blowers.commandBlowerOn(3)) //jonathan was here
             .onFalse(blowers.commandBlowerOff(3));
         this.controller
             .R1().onTrue(blowers.commandBlowerOn(4))
